@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap" rel="stylesheet">
+  <title>Frontend Mentor | 3-column preview card component</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+    }
+    body{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .main-container{
+      height: 80vh;
+      width: 75vh;
+      display: flex;
+      flex-direction: row;
+    }
+    img{
+      width: 70px;
+    }
+    .common{
+      height: 80vh;
+      width: 25vh;
+      padding: 25px;
+      color: hsla(0, 0%, 100%, 0.75);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    h1{
+      font-family: "Lexend Deca", cursive;
+      color: white;
+    }
+    .normal{
+      background-color: hsl(31, 77%, 52%);
+      border-radius: 10px 0px 0px 10px;
+    }
+    .deluxe{
+      background-color: hsl(184, 100%, 22%);
+    }
+    .luxury{
+      background-color: hsl(179, 100%, 13%);
+      border-radius: 0px 10px 10px 0px;
+    }
+    .learn{
+      border-radius: 60px;
+      height: 30px;
+      background-color: white;
+    }
+    .sedanlearn{
+      color: hsl(31, 77%, 52%);
+    }
+    .suvlearn{
+      color: hsl(184, 100%, 22%);
+    }
+    .luxurylearn{
+      color: hsl(179, 100%, 13%);
+    }
+    .sedanlearn:hover{
+      color: white;
+      border: 2px solid white;
+      background-color: hsl(31, 77%, 52%);
+    }
+    .suvlearn:hover{
+      color: white;
+      border: 2px solid white;
+      background-color: hsl(184, 100%, 22%);
+    }
+    .luxurylearn:hover{
+      color: white;
+      background-color: hsl(179, 100%, 13%);
+      border: 2px solid white;
+    }
+    button{
+      border: 0px;
+    }
+  </style>
+<body>
+    <div class="main-container">
+      <div class="normal common">
+        <img src="./images/icon-suvs.svg" alt="Normal">
+        <h1>SEDANS</h1>
+        <p>Choose a SEDAN for its affordability and its excellent fuel economy. Ideal for cruising through the city or on your next road trip.</p>
+        <button class="learn sedanlearn">Learn more</button>
+      </div>
+      <div class="deluxe common">
+        <img src="./images/icon-suvs.svg" alt="Deluxe">
+        <h1>SUVS</h1>
+        <p>Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</p>
+        <button class="learn suvlearn">Learn more</button>
+      </div>
+      <div class="luxury common">
+        <img src="./images/icon-luxury.svg" alt="Luxury">
+        <h1>LUXURY</h1>
+        <p>Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.</p>
+        <button class="learn luxurylearn">Learn more</button>
+      </div>
+    </div>
+</body>
+</html>
